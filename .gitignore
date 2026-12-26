@@ -1,0 +1,13 @@
+# Godot 4+
+.godot/
+.nomedia
+*.import
+export_presets.cfg
+exports/
+build/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
